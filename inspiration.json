@@ -1,0 +1,34 @@
+[
+  {
+    
+    "id": 1,
+    "name": "Granny Square",
+    "difficulty": "Beginner",
+    "description": "Crochet square for blankets and bags."
+    
+  },
+  {
+    
+    "id": 2,
+    "name": "Crochet Tote Bag",
+    "difficulty": "Intermediate",
+    "description": "A reusable bag for everyday use."
+    
+  },
+  {
+    
+    "id": 3,
+    "name": "Crochet Flower",
+    "difficulty": "Beginner",
+    "description": "A small decorative flower."
+    
+  },
+  {
+    
+    "id": 4,
+    "name": "Patchwork Cardigan",
+    "difficulty": "Advanced",
+    "description": "Cardigan made from crochet squares."
+    
+  }
+]
